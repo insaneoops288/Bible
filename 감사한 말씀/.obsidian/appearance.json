@@ -4,5 +4,6 @@
   "interfaceFontFamily": "맑은 고딕",
   "textFontFamily": "맑은 고딕",
   "monospaceFontFamily": "맑은 고딕",
-  "showRibbon": true
+  "showRibbon": true,
+  "cssTheme": "ITS Theme"
 }
