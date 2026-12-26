@@ -15,7 +15,10 @@
               "state": {
                 "file": "01. 쉬운성경(NIV) 마태복음(Matthew).md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "01. 쉬운성경(NIV) 마태복음(Matthew)"
